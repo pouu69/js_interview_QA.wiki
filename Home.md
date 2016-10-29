@@ -1,1 +1,1 @@
-Welcome to the js_interview_exam wiki!
+[1. Essential Question](https://github.com/pouu69/js_basic_question/wiki/1.-Essential-Questions)
